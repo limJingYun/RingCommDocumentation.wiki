@@ -37,6 +37,7 @@ If you would like to activate your ring, proceed to the readers at the back
 scan your ring at the readers, the CAN Number of the ring will pop up, fill in the activation form located on the tables.
 Submit activation form to FM Office. (Building 5 - Fab Lab, next to Bicycle Lab)
 
+### I didn't receive any email. What do?
 
 ### What if I registered the wrong size? / I want a size change how ah?
 Take the ring size that has been allocated to you
