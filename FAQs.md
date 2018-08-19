@@ -45,9 +45,9 @@ Should you not get an SUTD Ring now, it is highly likely that you would have to 
 
 ### I want to switch access back to my red card, how ah?
 *Doing this would mean that you would incur an administrative charge of $10.70 with FM Office*
-Where: FM Office (building 5, Fab Lab building, beside bicycle rack)
-When: FM Office Opening Hours: 0830-1730
-How: 
+-_Where_: FM Office (building 5, Fab Lab building, beside bicycle rack)
+-_When_: FM Office Opening Hours: 0830-1730
+-_How_: 
 
 	1. Get activation form
 	2. Fill in form (CAN ID is 16-digit number at the back of your red card, right at the bottom)
