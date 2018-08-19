@@ -2,9 +2,10 @@ Documentation of how the ring release will happen
 
 System Developed by heikern and Ashwin RingComm2016
 
-|---5 tables with readers & forms------|
+| reader & form | reader & form | reader & form  | reader & form | reader & form |
 
-|---5 ring collection counters---------|
+| collection counter |  collection counter |  collection counter |  collection counter |  collection counter |  
+
 
 1. Student will receive a receipt with unique QR code. 
 2. Present receipt and QR Code to Counter
