@@ -13,7 +13,9 @@ System Developed by heikern and Ashwin RingComm2016
     should the ring be scanned again, an error will be thrown
 4. Counter will scan QR code ring box and give student the ring (this registers on RingComm backend that we have given out x number of rings)
 5. Student collects ring
-		A. IF student wants to activate ring
+
+	A. IF student wants to activate ring
+	
 1. go to the tables at the back
 2. scan ring on reader
 3. take note of RING CAN ID
