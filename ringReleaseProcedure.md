@@ -15,12 +15,12 @@ System Developed by heikern and Ashwin RingComm2016
 5. Student collects ring
 
 	A. IF student wants to activate ring
-	
 		1. go to the tables at the back
 		2. scan ring on reader
 		3. take note of RING CAN ID
 		4. fill out form to request to transfer access to ring. Ring CAN ID is the number reader shows when you scan your ring on the reader
 
-		B. IF student does NOT want to activate ring
-1. collect ring
-2. good bye
+	B. IF student does NOT want to activate ring
+		
+		1. collect ring
+		2. good bye
