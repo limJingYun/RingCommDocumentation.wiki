@@ -48,6 +48,7 @@ Should you not get an SUTD Ring now, it is highly likely that you would have to 
 Where: FM Office (building 5, Fab Lab building, beside bicycle rack)
 When: FM Office Opening Hours: 0830-1730
 How: 
+
 	1. Get activation form
 	2. Fill in form (CAN ID is 16-digit number at the back of your red card, right at the bottom)
 
@@ -63,8 +64,9 @@ How:
 2.  Staff will scan your QR code and give you your registered ring size. 
 3.  If you would like to activate your ring, proceed to the readers at the back:
 *there is no administrative fee involved in switching access to your SUTD Ring, however an administrative charge of $10.70 is due to FM Office should switch access back from your SUTD Ring to your red card* 
-		1.  scan your ring at the readers, the CAN Number of the ring will pop up, fill in the activation form located on the tables.
-		2. Submit activation form to FM Office. (Building 5 - Fab Lab, next to Bicycle Lab)
+    
+	1.  scan your ring at the readers, the CAN Number of the ring will pop up, fill in the activation form located on the tables.
+    2. Submit activation form to FM Office. (Building 5 - Fab Lab, next to Bicycle Lab)
 
 ### I didn't receive any email. Liddat how?
 This could be because you did not register for a SUTD Ring or entered the wrong student ID.
