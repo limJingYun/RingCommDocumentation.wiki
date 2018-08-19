@@ -27,7 +27,7 @@ Should you not get an SUTD Ring now, it is highly likely that you would have to 
 
 
 ### How do I switch access to my SUTD Ring and how much will it cost?
-*Swtiching access to SUTD Ring is free of charge, however when you switch access back to your red card, an administrative charge of $10.70 is icurred with FM Office.*
+*Switching access to SUTD Ring is free of charge, however when you switch access back to your red card, an administrative charge of $10.70 is incurred with FM Office.*
 
 #### At the ring Collection
 1. Proceed to the tables with the readers.
@@ -45,9 +45,9 @@ Should you not get an SUTD Ring now, it is highly likely that you would have to 
 
 ### I want to switch access back to my red card, how ah?
 *Doing this would mean that you would incur an administrative charge of $10.70 with FM Office*
--_Where_: FM Office (building 5, Fab Lab building, beside bicycle rack)
--_When_: FM Office Opening Hours: 0830-1730
--_How_: 
+- __Where__: FM Office (building 5, Fab Lab building, beside bicycle rack)
+- __When__: FM Office Opening Hours: 0830-1730
+- __How__: 
 
 	1. Get activation form
 	2. Fill in form (CAN ID is 16-digit number at the back of your red card, right at the bottom)
