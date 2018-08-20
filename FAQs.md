@@ -20,7 +20,7 @@ This new method of production as well as the ring's new design makes this versio
 ### What can the SUTD Ring NOT do?
 1. EZ Link 
 
-	In line with the SUTD Ring's main purpose of serving as a symbol of SUTD's. RingComm chose to only include functionalities pertinent to the SUTD Community like school access.
+	In line with the SUTD Ring's main purpose of serving as a symbol of SUTD's identity. RingComm chose to only include functionalities pertinent to the SUTD Community like school access.
 2. Access hostel room
 	
 	The SUTD Ring can only access places your red card can access. 
