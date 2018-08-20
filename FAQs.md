@@ -2,8 +2,27 @@
 
 ## General FAQs
 
-### What is the SUTD Ring? 
-If you are tired of using your boring old red card to access school facilities, simply activate your SUTD Ring. The SUTD Ring gives you access to school facilities just like your red card. 
+### What is the SUTD Ring?
+Beyond just a cool way to access school facilities, the SUTD Ring is meant to emobody SUTD's unique identity. 
+The Ring's angular and hexagonal shape resembles a nut, symbolizing the maker culture in SUTD. 
+The emphasis on both aesthetics and functionality in the design process of the Ring, symbolizes the marriage of aesthetics and functionality in SUTD.
+More importantly, we hope that this unique product can serve as a symbol every SUTDent can identify with and remember their interesting memories in SUTD by. 
+
+### How is this SUTD Ring different from the previous one?
+Different production methods & quality. In this release, the SUTD Ring would be injection moulded NOT 3D printed. 
+This means the ring has a better, smoother finish instead of having 3D printed grooves/texture.
+This new method of production as well as the ring's new design makes this version more durable than previous ones, which means that the only thing stronger than the new SUTD Ring is probably your will to pass your finals. 
+ 
+### What can the SUTD Ring do?
+1. School access: it can give you the same access functionalities as your red card (__provided you switch access from your card to your ring__)
+2. Help you attain happiness. If you stare long enough into the SUTD logo, you can remember how you felt term 1 was tough and have a good long laugh at your term 1 self.
+
+### What can the SUTD Ring NOT do?
+1. EZ Link 
+In line with the SUTD Ring's main purpose of serving as a symbol of SUTD's. RingComm chose to only include functionalities pertinent to the SUTD Community like school access.
+2. Access hostel room
+The SUTD Ring can only access places your red card can access. 
+3. Escape all your 10.70 fines.  
  
 ### Can I use BOTH my SUTD Ring and red card to access school facilities? 
 No. You can only *switch access* from your red card to your SUTD Ring.  
