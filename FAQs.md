@@ -19,9 +19,11 @@ This new method of production as well as the ring's new design makes this versio
 
 ### What can the SUTD Ring NOT do?
 1. EZ Link 
-In line with the SUTD Ring's main purpose of serving as a symbol of SUTD's. RingComm chose to only include functionalities pertinent to the SUTD Community like school access.
+
+	In line with the SUTD Ring's main purpose of serving as a symbol of SUTD's. RingComm chose to only include functionalities pertinent to the SUTD Community like school access.
 2. Access hostel room
-The SUTD Ring can only access places your red card can access. 
+	
+	The SUTD Ring can only access places your red card can access. 
 3. Escape all your 10.70 fines.  
  
 ### Can I use BOTH my SUTD Ring and red card to access school facilities? 
@@ -43,7 +45,6 @@ Should you not get an SUTD Ring now, it is highly likely that you would have to 
 ### Why can't my ring work?
 1. You MUST switch access from your red card to your SUTD Ring 
 2. When accessing school facilities, tap your ring at the TOP LEFT HAND CORNER of the reader (where the light is). ince the ring is smaller than the card, the readers may be less sensitive to it.
-
 
 ### How do I switch access to my SUTD Ring and how much will it cost?
 *Switching access to SUTD Ring is free of charge, however when you switch access back to your red card, an administrative charge of $10.70 is incurred with FM Office.*
