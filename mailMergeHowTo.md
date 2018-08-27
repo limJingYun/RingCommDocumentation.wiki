@@ -9,6 +9,7 @@ Make sure you have the following windows **Desktop application**
 3. OutLook 
 
 ## 1. Log into Outlook Desktop
+[[images/logIntoOutlook.PNG]]
 
 ## 2. Open Publisher file in Testing Folder 
 ### A. Being Email Mail Merge wizard
