@@ -70,6 +70,7 @@ Make sure you have the following windows **Desktop application**
 
 ## 3. Check your own OutLook mail, ensure mail is satisfactory, if not contact RingComm team to debug
 ### Mail should have: customized subject, customized name, customized Student ID, customized Ring Size, Visible QR code
+[[images/Satisfactory sampler receipt.PNG]]
 
 ## 4. Repeat steps 2A-2P (**excluding step Q**) for the actual folder once test mails are satisfactory 
 
